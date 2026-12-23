@@ -1,11 +1,18 @@
 ## 🤝 Connect With Me
 
-\<p align="left"> \<a href="YOUR_LINKEDIN_LINK"> \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)"/> \</a>
+<p align="left">
+  <a href="www.linkedin.com/in/ashish-kumar-6857183a1">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  
+  <a href="https://instagram.com/_ashu.__.18">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
 
-\<a href="[https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)"/> \</a> \</p>
-
+  <a href="https://github.com/ashishsrivastav000">
+    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ## 🚀 About Me
 
