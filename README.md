@@ -1,12 +1,11 @@
-<h1 align="center">Hey 👋, I'm Ashish</h1>
+## 🤝 Connect With Me
 
-<h3 align="center">BCA Student | Aspiring Software Developer 🚀</h3>
+\<p align="left"> \<a href="YOUR_LINKEDIN_LINK"> \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin)"/> \</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Learning+.+Building+.+Growing.;Future+Software+Developer" />
-</p>
+\<a href="[https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/)"> \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a>
 
----
+\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)"/> \</a> \</p>
+
 
 ## 🚀 About Me
 
